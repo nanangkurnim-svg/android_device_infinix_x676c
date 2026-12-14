@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="x676c-gh" fetch="https://github.com/" revision="lineage-24.0" />
+  <project remote="x676c-gh" name="nanangkurnim-svg/android_device_infinix_x676c" path="device/infinix/x676c" />
+  <project remote="x676c-gh" name="LineageOS/android_hardware_mediatek" path="hardware/mediatek" />
+  <project remote="x676c-gh" name="LineageOS/android_device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" />
+  <!-- Enable only after publication. Use local artifacts until then.
+  <project remote="x676c-gh" name="nanangkurnim-svg/android_device_infinix_x676c-kernel" path="device/infinix/x676c-kernel" />
+  <project remote="x676c-gh" name="nanangkurnim-svg/proprietary_vendor_infinix_x676c" path="vendor/infinix/x676c" />
+  -->
+</manifest>

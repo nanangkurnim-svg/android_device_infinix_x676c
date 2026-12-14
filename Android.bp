@@ -1,0 +1,79 @@
+//
+// Copyright (C) 2024 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+cc_prebuilt_library_shared {
+    name: "libbinder-v31",
+    vendor: true,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: ["vndk/v31/arm/libbinder-v31.so"],
+        },
+        android_arm64: {
+            srcs: ["vndk/v31/arm64/libbinder-v31.so"],
+        },
+    },
+    compile_multilib: "both",
+    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "libhidlbase-v31",
+    vendor: true,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: ["vndk/v31/arm/libhidlbase-v31.so"],
+        },
+        android_arm64: {
+            srcs: ["vndk/v31/arm64/libhidlbase-v31.so"],
+        },
+    },
+    compile_multilib: "both",
+    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "libutils-v31",
+    vendor: true,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: ["vndk/v31/arm/libutils-v31.so"],
+        },
+        android_arm64: {
+            srcs: ["vndk/v31/arm64/libutils-v31.so"],
+        },
+    },
+    compile_multilib: "both",
+    check_elf_files: false,
+}
+
+prebuilt_etc {
+    name: "android.hardware.media.c2-v4l2-extended-seccomp_policy",
+    src: "configs/seccomp/android.hardware.media.c2-v4l2-extended-seccomp_policy",
+    filename: "android.hardware.media.c2-extended-seccomp_policy",
+    sub_dir: "seccomp_policy",
+    vendor: true,
+    overrides: [
+        "android.hardware.media.c2@1.2-mediatek",
+        "manifest_media_c2_V1_2_default.xml",
+    ],
+}
+
+filegroup {
+    name: "x676c_codec2_init_rc",
+    srcs: ["configs/codec2.rc"],
+}
